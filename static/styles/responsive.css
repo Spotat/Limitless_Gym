@@ -1,0 +1,115 @@
+@media (max-width: 768px) {
+  .section { padding: 4.5rem 6vw; }
+  .hero { min-height: 760px; min-height: 92svh; }
+  .hero-photo { background-image: linear-gradient(90deg, rgba(10,10,12,.88), rgba(10,10,12,.68)), linear-gradient(0deg, rgba(10,10,12,.8), transparent 55%), url("../images/gym-floor.jpg"); background-position: 58% center; }
+  .hero-copy { width: 88vw; padding: 11rem 0 8rem 7vw; }
+  .hero h1 { font-size: clamp(5rem, 17vw, 8.5rem); }
+  .hero-index { display: none; }
+  .hero-caption { right: 7vw; left: 7vw; font-size: .48rem; }
+  .quick-strip { grid-template-columns: 1fr; padding: 0 6vw; }
+  .quick-item { min-height: 92px; padding: .8rem 0; border-right: 0; border-bottom: 1px solid rgba(16,16,18,.24); }
+  .quick-item:last-child { border-bottom: 0; }
+  .story-grid, .team-preview, .hours-preview-grid, .faq-layout, .editorial-intro, .team-roster, .contact-grid, .contact-faq { grid-template-columns: 1fr; }
+  .story-grid, .team-preview { gap: 2.5rem; }
+  .story-image, .team-card-photo { min-height: 350px; }
+  .section-heading-row { display: block; }
+  .section-heading-row>p { margin-top: 1.5rem; }
+  .lane-grid { grid-template-columns: 1fr; }
+  .lane-card, .lane-card:last-child { grid-column: auto; min-height: 300px; }
+  .starter-note { align-items: flex-start; flex-wrap: wrap; }
+  .starter-note p { flex: 1 1 calc(100% - 3rem); }
+  .starter-note a { margin-left: 2.2rem; }
+  .steps-band { grid-template-columns: 1fr; padding: 4.5rem 7vw; }
+  .steps-list li { grid-template-columns: 44px 1fr; }
+  .steps-vertical-label { display: none; }
+  .proof-section { min-height: 690px; }
+  .proof-content { padding: 4.5rem 7vw; }
+  .proof-stats { grid-template-columns: 1fr; gap: .9rem; }
+  .proof-stats>div { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 1rem; }
+  .proof-stats strong { font-size: 2.3rem; }
+  .hours-preview-grid { gap: 2rem; }
+  .membership-tease { align-items: flex-start; }
+  .rate-stamp { flex-basis: 145px; width: 145px; height: 145px; }
+  .rate-stamp strong { font-size: 2.1rem; }
+  .footer-main { grid-template-columns: repeat(2, 1fr); gap: 2rem 1.4rem; }
+  .page-hero { min-height: 490px; padding: 8rem 7vw 3.5rem; }
+  .page-hero h1 { font-size: clamp(4rem, 15vw, 7rem); }
+  .quote-panel { grid-template-columns: 1fr; gap: 1rem; }
+  .pillars-grid, .scale-steps { grid-template-columns: 1fr; }
+  .zones-grid { grid-template-columns: 1fr; }
+  .pillar { min-height: auto; }
+  .service-list { grid-template-columns: 1fr; }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .price-card { min-height: 300px; }
+  .payment-grid { grid-template-columns: 1fr; gap: .5rem; }
+  .map-panel, .map-panel iframe { min-height: 300px; height: 300px; }
+  .map-details { align-items: flex-start; flex-direction: column; }
+  .inline-cta { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 580px) {
+  .section { padding: 3.8rem 1rem; }
+  .site-header { min-height: 70px; padding: 0 1rem; }
+  .wordmark span { font-size: 1.6rem; }
+  .hero { min-height: 700px; min-height: 94svh; }
+  .hero-copy { width: 100%; padding: 10rem 1rem 7rem; }
+  .hero h1 { font-size: clamp(4.5rem, 19vw, 7rem); }
+  .hero-copy .eyebrow { flex-wrap: wrap; font-size: .55rem; }
+  .hero-caption { right: 1rem; left: 1rem; font-size: .43rem; }
+  .hero-caption span:last-child { text-align: right; }
+  .button-row { align-items: flex-start; flex-direction: column; gap: .8rem; }
+  .button { width: 100%; }
+  .quick-strip { padding: 0 1rem; }
+  .quick-item { gap: .8rem; }
+  .quick-item strong { font-size: .78rem; }
+  .section-kicker { font-size: .48rem; }
+  .section-kicker span:last-child { text-align: right; }
+  h2 { font-size: clamp(2.8rem, 14vw, 4.2rem); }
+  .story-image, .team-card-photo { min-height: 300px; }
+  .lane-card { padding: 1.4rem; }
+  .starter-note { padding: 1rem; }
+  .steps-band { padding: 3.8rem 1rem; }
+  .proof-content { padding: 3.8rem 1rem; }
+  .proof-section { min-height: 640px; }
+  .proof-stats>div { align-items: flex-start; flex-direction: column; gap: 0; }
+  .membership-tease { flex-direction: column; gap: 2rem; }
+  .rate-stamp { flex-basis: auto; width: 150px; height: 150px; }
+  .faq-layout { gap: 2rem; }
+  .footer-main { grid-template-columns: 1fr 1fr; }
+  .footer-brand, .footer-note { grid-column: 1 / -1; }
+  .footer-bottom { flex-wrap: wrap; font-size: .45rem; }
+  .whatsapp-pill { right: 1rem; bottom: max(1rem, env(safe-area-inset-bottom)); }
+  .page-hero { min-height: 470px; padding: 7rem 1rem 3rem; }
+  .page-hero h1 { font-size: clamp(3.8rem, 17vw, 6rem); }
+  .editorial-intro { gap: 1rem; }
+  .quote-panel { padding: 3rem 1rem; }
+  .hours-controls { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .day-tab { min-width: 0; padding: .5rem .3rem; font-size: .53rem; }
+  .hours-table th, .hours-table td { padding: .8rem .55rem; }
+  .hours-table th { font-size: .48rem; }
+  .hours-table th[scope="row"] { width: 20%; font-size: .6rem; }
+  .hours-table td:last-child { text-align: left; }
+  .hours-table .button { padding: .45rem .5rem; font-size: .55rem; }
+  .form-grid { grid-template-columns: 1fr; gap: 0; }
+  .contact-form { padding: 1.1rem; }
+  .map-panel, .map-panel iframe { height: 280px; min-height: 280px; }
+  .map-details .button { width: 100%; }
+}
+@media (max-width: 960px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .hours-table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  .hours-table tbody tr { display: grid; grid-template-columns: 1fr 1fr; }
+  .hours-table th[scope="row"] { width: auto; }
+  .hours-table td:last-child { grid-column: 1 / -1; text-align: left; }
+}
+@media (max-width: 640px) {
+  .map-panel, .map-panel iframe { height: 280px; min-height: 280px; }
+  .form-grid { grid-template-columns: 1fr; gap: 0; }
+  .form-submit { width: 100%; }
+}
+@media (max-width: 580px) {
+  .hours-table tbody tr { grid-template-columns: 1fr; }
+  .hours-table th[scope="row"] { width: auto; }
+  .hours-table td:last-child { grid-column: auto; }
+}

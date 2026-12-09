@@ -1,0 +1,8 @@
+[data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 650ms var(--ease-out), transform 650ms var(--ease-out); }
+[data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+.image-frame img, .hero-photo { transition: transform 900ms var(--ease-out); }
+.image-frame:hover img { transform: scale(1.04); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  [data-reveal] { opacity: 1; transform: none; }
+}

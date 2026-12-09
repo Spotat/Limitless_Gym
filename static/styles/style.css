@@ -1,0 +1,16 @@
+.section-qualities { background: var(--color-section-qualities); }
+.section-programmes { background: var(--color-section-programmes); }
+.section-timetable { background: var(--color-section-timetable); }
+.section-spaced-top { margin-top: 2rem; }
+.map-copy { color: var(--color-muted); }
+.team-roster-photo { height: 430px; object-fit: cover; }
+.team-roster-image { position: relative; overflow: hidden; }
+.zones-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+.zone-card { min-height: 230px; padding: 1.5rem; border-top: 2px solid var(--color-accent); border-radius: 2px; background: var(--color-section-about); }
+.zone-card span { color: var(--color-accent); font-family: "Bebas Neue", Impact, sans-serif; font-size: 1.5rem; }
+.zone-card h3 { margin: 1.5rem 0 .5rem; }
+.zone-card p { margin: 0; color: var(--color-muted); font-size: .8rem; }
+.nav-open { overflow: hidden; }
+[hidden] { display: none !important; }
+.footer-main a:not(.wordmark) { min-height: 44px; }
+.footer-bottom>a { display: inline-flex; min-height: 44px; align-items: center; }
